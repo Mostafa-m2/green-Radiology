@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ========== SEO CORE ========== -->
+    <title>Green Radiology: Environmental Sustainability in Medical Imaging</title>
+    <meta name="description" content="Research on Green Radiology: Assessing awareness and readiness of radiologic technologists toward environmental sustainability in MRI, CT, Ultrasound, and X-ray departments. Net-Zero healthcare strategies, AI-driven dose reduction, and waste management.">
+    <meta name="keywords" content="Green Radiology, sustainable medical imaging, radiologic technologists, environmental sustainability, MRI carbon footprint, CT energy consumption, net-zero healthcare, AI dose reduction, contrast media waste, PACS carbon footprint, Egypt radiology, healthcare emissions, helium MRI, gadolinium environmental impact">
+    <meta name="author" content="Misr University for Science and Technology">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Green Radiology: Environmental Sustainability in Medical Imaging">
+    <meta property="og:description" content="Assessing awareness and readiness of radiologic technologists toward environmental sustainability in medical imaging departments. A comprehensive research from Misr University.">
+    <meta property="og:image" content="https://yourusername.github.io/green-radiology/og-image.png">
+    <meta property="og:url" content="https://yourusername.github.io/green-radiology/">
+    <meta property="og:site_name" content="Green Radiology Research">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Green Radiology: Sustainability in Medical Imaging">
+    <meta name="twitter:description" content="Research on environmental sustainability awareness among radiologic technologists — MRI, CT, US, X-ray impact analysis.">
+    <meta name="twitter:image" content="https://yourusername.github.io/green-radiology/og-image.png">
+
+    <!-- Canonical URL (IMPORTANT: change after publishing) -->
+    <link rel="canonical" href="https://yourusername.github.io/green-radiology/">
+
+    <!-- Structured Data for Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "name": "Green Radiology: Assessing the Awareness and Readiness of Radiologic Technologists Toward Environmental Sustainability in Medical Imaging Departments",
+        "author": [
+            { "@type": "Person", "name": "Seham Mostafa Nassar" },
+            { "@type": "Person", "name": "Mohamed Abo Nabet" },
+            { "@type": "Person", "name": "Safia Wahba Emam" },
+            { "@type": "Person", "name": "Manar Maher Mohamed Amer" },
+            { "@type": "Person", "name": "Nada Osama Mohamed" },
+            { "@type": "Person", "name": "Abdulrahman Mohamed Hassan" },
+            { "@type": "Person", "name": "Mostafa Ahmed Abdelgawad" },
+            { "@type": "Person", "name": "Ahmed Sayed Mahmoud Ahmed" },
+            { "@type": "Person", "name": "Fares Saber Nayel" },
+            { "@type": "Person", "name": "Khaled Mohamed Mohy Eldin" }
+        ],
+        "editor": [
+            { "@type": "Person", "name": "Aya Abdelaziz Abdelhadi", "jobTitle": "Teaching Assistant" }
+        ],
+        "institution": {
+            "@type": "CollegeOrUniversity",
+            "name": "Misr University for Science and Technology",
+            "department": "Faculty of Applied Health Science Technology - Radiology & Medical Imaging Technology Program"
+        },
+        "keywords": "Green Radiology, Environmental Sustainability, Radiologic Technologists, Net-Zero Healthcare, AI Dose Reduction, MRI Carbon Footprint",
+        "abstract": "The global healthcare industry accounts for approximately 4.4% to 5% of net greenhouse gas emissions, with the Radiology Department standing out as a primary consumer of energy. This narrative review investigates the evolving paradigm of Green Radiology, focusing on the pivotal role of Radiologic Technologists as frontline operators of energy-intensive modalities.",
+        "datePublished": "2025",
+        "inLanguage": "en"
+    }
+    </script>
+
+    <!-- Sitemap reference for Google -->
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/green-radiology/sitemap.xml">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            50: '#ECFDF5', 100: '#D1FAE5', 200: '#A7F3D0',
+                            300: '#6EE7B7', 400: '#34D399', 500: '#10B981',
+                            600: '#059669', 700: '#047857', 800: '#065F46', 900: '#064E3B'
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4,0,0.6,1) infinite',
+                    },
+                    keyframes: {
+                        float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+        .stat-card:hover .stat-icon { transform: scale(1.15) rotate(-5deg); }
+        .stat-icon { transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+        .modality-card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px -12px rgba(0,0,0,0.12); }
+        .modality-card { transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+        .hero-gradient { background: linear-gradient(165deg, #064E3B 0%, #065F46 25%, #047857 50%, #0F766E 75%, #164E63 100%); }
+        .glass { background: rgba(255,255,255,0.08); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.12); }
+        .dot-pattern { background-image: radial-gradient(rgba(255,255,255,0.08) 1px, transparent 1px); background-size: 24px 24px; }
+        .green-glow { box-shadow: 0 0 60px rgba(16,185,129,0.15), 0 0 120px rgba(16,185,129,0.05); }
+        .nav-scrolled { background: rgba(255,255,255,0.92) !important; backdrop-filter: blur(20px) !important; box-shadow: 0 1px 3px rgba(0,0,0,0.06) !important; }
+        .nav-scrolled .nav-link { color: #0F172A !important; }
+        .nav-scrolled .nav-logo { color: #064E3B !important; }
+        .nav-scrolled .nav-cta { background: #064E3B !important; color: #fff !important; }
+        .did-you-know { background: linear-gradient(135deg, #ECFDF5 0%, #F0FDFA 50%, #F0F9FF 100%); }
+        .bar-animate { transition: height 1.2s cubic-bezier(0.16, 1, 0.3, 1); }
+        .collapsible-content { max-height: 0; overflow: hidden; transition: max-height 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+        .collapsible-content.open { max-height: 2000px; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #F1F5F9; }
+        ::-webkit-scrollbar-thumb { background: #94A3B8; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #64748B; }
+    </style>
+</head>
+<body class="bg-white font-sans text-slate-900 overflow-x-hidden">
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex items-center justify-between h-20">
+                <a href="#hero" class="nav-logo flex items-center gap-2.5 text-white transition-colors duration-300">
+                    <div class="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center">
+                        <i data-lucide="leaf" class="w-5 h-5"></i>
+                    </div>
+                    <span class="font-bold text-lg tracking-tight">Green Radiology</span>
+                </a>
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="#about" class="nav-link text-sm font-medium text-white/80 hover:text-white transition-colors">About</a>
+                    <a href="#modalities" class="nav-link text-sm font-medium text-white/80 hover:text-white transition-colors">Modalities</a>
+                    <a href="#technologists" class="nav-link text-sm font-medium text-white/80 hover:text-white transition-colors">RTs Role</a>
+                    <a href="#ai" class="nav-link text-sm font-medium text-white/80 hover:text-white transition-colors">AI & Digital</a>
+                    <a href="#recommendations" class="nav-link text-sm font-medium text-white/80 hover:text-white transition-colors">Recommendations</a>
+                    <a href="#conclusion" class="nav-cta inline-flex items-center gap-2 px-5 py-2.5 bg-white/15 text-white text-sm font-semibold rounded-full hover:bg-white/25 transition-all">
+                        Conclusion
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+                <button id="mobileMenuBtn" class="lg:hidden text-white p-2" aria-label="Toggle menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-100 shadow-xl">
+            <div class="px-6 py-4 space-y-1">
+                <a href="#about" class="mobile-link block py-3 text-slate-700 font-medium border-b border-slate-50">About the Study</a>
+                <a href="#modalities" class="mobile-link block py-3 text-slate-700 font-medium border-b border-slate-50">Imaging Modalities</a>
+                <a href="#technologists" class="mobile-link block py-3 text-slate-700 font-medium border-b border-slate-50">Role of RTs</a>
+                <a href="#ai" class="mobile-link block py-3 text-slate-700 font-medium border-b border-slate-50">AI & Digital</a>
+                <a href="#waste" class="mobile-link block py-3 text-slate-700 font-medium border-b border-slate-50">Waste Management</a>
+                <a href="#barriers" class="mobile-link block py-3 text-slate-700 font-medium border-b border-slate-50">Barriers</a>
+                <a href="#recommendations" class="mobile-link block py-3 text-slate-700 font-medium border-b border-slate-50">Recommendations</a>
+                <a href="#conclusion" class="mobile-link block py-3 text-brand-700 font-semibold">Conclusion</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <header id="hero" class="hero-gradient relative min-h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 dot-pattern"></div>
+        <div class="absolute top-20 right-10 w-72 h-72 bg-brand-400/10 rounded-full blur-3xl animate-float"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-teal-400/8 rounded-full blur-3xl animate-float" style="animation-delay:-3s"></div>
+        <div class="absolute top-1/3 right-1/4 w-48 h-48 bg-emerald-300/5 rounded-full blur-2xl animate-pulse-slow"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 pt-32 pb-20 w-full">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
+                    <span class="w-2 h-2 bg-brand-400 rounded-full animate-pulse"></span>
+                    <span class="text-white/80 text-sm font-medium">Research from Misr University for Science & Technology</span>
+                </div>
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.05] tracking-tight mb-6">
+                    Green<br><span class="text-brand-300">Radiology</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-white/70 font-light leading-relaxed max-w-2xl mb-4">
+                    Assessing the Awareness and Readiness of Radiologic Technologists Toward Environmental Sustainability in Medical Imaging
+                </p>
+                <p class="text-base text-white/50 font-light max-w-xl mb-10">
+                    Healthcare contributes 4.4–5% of global greenhouse gas emissions. Radiology stands at the center of this crisis — and its solution.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#about" class="inline-flex items-center gap-2.5 px-7 py-4 bg-white text-brand-900 font-semibold rounded-full hover:bg-brand-50 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-black/10">
+                        Explore the Research
+                        <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#modalities" class="inline-flex items-center gap-2.5 px-7 py-4 glass text-white font-semibold rounded-full hover:bg-white/15 transition-all">
+                        <i data-lucide="activity" class="w-4 h-4"></i>
+                        Modality Impact
+                    </a>
+                </div>
+            </div>
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="glass rounded-2xl p-5">
+                    <div class="text-3xl md:text-4xl font-bold text-white">5%</div>
+                    <div class="text-sm text-white/50 mt-1">Global GHG from healthcare</div>
+                </div>
+                <div class="glass rounded-2xl p-5">
+                    <div class="text-3xl md:text-4xl font-bold text-white">70%</div>
+                    <div class="text-sm text-white/50 mt-1">MRI energy wasted idle</div>
+                </div>
+                <div class="glass rounded-2xl p-5">
+                    <div class="text-3xl md:text-4xl font-bold text-white">90%</div>
+                    <div class="text-sm text-white/50 mt-1">Contrast excreted unchanged</div>
+                </div>
+                <div class="glass rounded-2xl p-5">
+                    <div class="text-3xl md:text-4xl font-bold text-white">85%</div>
+                    <div class="text-sm text-white/50 mt-1">RTs concerned, &lt;25% trained</div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+            <span class="text-white/30 text-xs tracking-widest uppercase">Scroll</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-white/30"></i>
+        </div>
+    </header>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="py-24 lg:py-32 bg-white" aria-label="About the Study">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+                <div class="reveal">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-brand-50 rounded-full mb-6">
+                        <i data-lucide="book-open" class="w-4 h-4 text-brand-600"></i>
+                        <span class="text-brand-700 text-xs font-semibold tracking-wider uppercase">About the Study</span>
+                    </div>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight mb-6">
+                        The healing sector is<br><span class="text-brand-600">harming the planet</span>
+                    </h2>
+                    <p class="text-lg text-slate-500 leading-relaxed mb-6">
+                        If healthcare were a sovereign nation, it would be the <strong class="text-slate-700">5th largest emitter</strong> of greenhouse gases on Earth — producing more carbon than the entire international aviation industry.
+                    </p>
+                    <p class="text-lg text-slate-500 leading-relaxed mb-8">
+                        This narrative review investigates the evolving paradigm of "Green Radiology," focusing on Radiologic Technologists as frontline operators of energy-intensive modalities, while analyzing the critical "Knowledge-Action Gap."
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-brand-100 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-700"></i></div><p class="text-slate-600">Evaluate carbon emissions across MRI, CT, Ultrasound, and X-ray</p></div>
+                        <div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-brand-100 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-700"></i></div><p class="text-slate-600">Assess digital carbon footprint of PACS storage and data retrieval</p></div>
+                        <div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-brand-100 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-700"></i></div><p class="text-slate-600">Investigate waste management for clinical, chemical, and e-waste</p></div>
+                        <div class="flex items-start gap-3"><div class="w-6 h-6 rounded-full bg-brand-100 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-700"></i></div><p class="text-slate-600">Evaluate AI and hardware innovations for environmental mitigation</p></div>
+                    </div>
+                </div>
+                <div class="reveal reveal-delay-2">
+                    <div class="bg-slate-50 rounded-3xl p-8 lg:p-10 border border-slate-100 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-brand-100/50 rounded-full -translate-y-1/2 translate-x-1/2 blur-2xl"></div>
+                        <div class="relative">
+                            <div class="flex items-center gap-2 mb-5"><i data-lucide="file-text" class="w-5 h-5 text-brand-600"></i><span class="text-sm font-bold text-brand-700 tracking-wide uppercase">Abstract</span></div>
+                            <p class="text-slate-600 leading-relaxed text-[15px] mb-4">The global healthcare industry accounts for <strong class="text-slate-800">~4.4–5% of net GHG emissions</strong>, with Radiology as a primary energy consumer and significant producer of hazardous waste.</p>
+                            <p class="text-slate-600 leading-relaxed text-[15px] mb-4">This review addresses localized challenges in Egypt — rising temperatures stressing cooling infrastructures — and evaluates <strong class="text-slate-800">AI-driven dose reduction, helium-free technologies, and efficient waste management</strong> as a strategic roadmap for Net-Zero radiology.</p>
+                            <p class="text-slate-600 leading-relaxed text-[15px]">The study concludes that sustainable diagnostics necessitates a <strong class="text-slate-800">dual approach</strong>: formal integration of environmental literacy into RT curricula, alongside continuous professional development programs.</p>
+                            <div class="flex flex-wrap gap-2 mt-6">
+                                <span class="px-3 py-1 bg-white rounded-full text-xs font-medium text-slate-600 border border-slate-200">Green Radiology</span>
+                                <span class="px-3 py-1 bg-white rounded-full text-xs font-medium text-slate-600 border border-slate-200">Net-Zero Healthcare</span>
+                                <span class="px-3 py-1 bg-white rounded-full text-xs font-medium text-slate-600 border border-slate-200">Climate Resilience</span>
+                                <span class="px-3 py-1 bg-white rounded-full text-xs font-medium text-slate-600 border border-slate-200">Egypt</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== KEY CONCEPTS ========== -->
+    <section id="concepts" class="py-24 lg:py-32 bg-slate-50" aria-label="Key Concepts">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-brand-100 rounded-full mb-6"><i data-lucide="lightbulb" class="w-4 h-4 text-brand-700"></i><span class="text-brand-700 text-xs font-semibold tracking-wider uppercase">Key Concepts</span></div>
+                <h2 class="text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight mb-4">Understanding the Framework</h2>
+                <p class="text-lg text-slate-500">The foundational concepts driving sustainable medical imaging practices</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <article class="reveal reveal-delay-1 bg-white rounded-2xl p-8 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-400 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-50 flex items-center justify-center mb-6 group-hover:bg-brand-100 transition-colors"><i data-lucide="leaf" class="w-7 h-7 text-brand-600"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Green Radiology</h3>
+                    <p class="text-slate-500 text-[15px] leading-relaxed mb-4">A sustainable approach minimizing negative environmental effects, built on four pillars:</p>
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-2.5"><div class="w-1.5 h-1.5 bg-brand-500 rounded-full"></div><span class="text-sm text-slate-600">Resource Conservation</span></div>
+                        <div class="flex items-center gap-2.5"><div class="w-1.5 h-1.5 bg-brand-500 rounded-full"></div><span class="text-sm text-slate-600">Waste Management</span></div>
+                        <div class="flex items-center gap-2.5"><div class="w-1.5 h-1.5 bg-brand-500 rounded-full"></div><span class="text-sm text-slate-600">Contrast Optimization</span></div>
+                        <div class="flex items-center gap-2.5"><div class="w-1.5 h-1.5 bg-brand-500 rounded-full"></div><span class="text-sm text-slate-600">Equipment Lifecycle</span></div>
+                    </div>
+                </article>
+                <article class="reveal reveal-delay-2 bg-white rounded-2xl p-8 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-400 group">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-50 flex items-center justify-center mb-6 group-hover:bg-teal-100 transition-colors"><i data-lucide="triangle" class="w-7 h-7 text-teal-600"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Three Pillars</h3>
+                    <p class="text-slate-500 text-[15px] leading-relaxed mb-4">Balanced integration in healthcare delivery:</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3 p-3 bg-teal-50/60 rounded-xl"><i data-lucide="trees" class="w-4 h-4 text-teal-600 mt-0.5 flex-shrink-0"></i><div><div class="text-sm font-semibold text-slate-800">Environmental</div><div class="text-xs text-slate-500">Reducing CO₂, preserving resources</div></div></div>
+                        <div class="flex items-start gap-3 p-3 bg-sky-50/60 rounded-xl"><i data-lucide="users" class="w-4 h-4 text-sky-600 mt-0.5 flex-shrink-0"></i><div><div class="text-sm font-semibold text-slate-800">Social</div><div class="text-xs text-slate-500">Equitable access, community health</div></div></div>
+                        <div class="flex items-start gap-3 p-3 bg-amber-50/60 rounded-xl"><i data-lucide="trending-up" class="w-4 h-4 text-amber-600 mt-0.5 flex-shrink-0"></i><div><div class="text-sm font-semibold text-slate-800">Economic</div><div class="text-xs text-slate-500">Cost efficiency, lifecycle value</div></div></div>
+                    </div>
+                </article>
+                <article class="reveal reveal-delay-3 bg-white rounded-2xl p-8 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-400 group">
+                    <div class="w-14 h-14 rounded-2xl bg-orange-50 flex items-center justify-center mb-6 group-hover:bg-orange-100 transition-colors"><i data-lucide="cloud" class="w-7 h-7 text-orange-600"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Emission Scopes</h3>
+                    <p class="text-slate-500 text-[15px] leading-relaxed mb-4">Carbon categorized across the radiology lifecycle:</p>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3"><div class="w-8 h-8 rounded-lg bg-red-100 flex items-center justify-center flex-shrink-0"><span class="text-xs font-bold text-red-600">S1</span></div><div><div class="text-sm font-semibold text-slate-800">Direct</div><div class="text-xs text-slate-500">Onsite fuel, gas leaks</div></div></div>
+                        <div class="flex items-center gap-3"><div class="w-8 h-8 rounded-lg bg-orange-100 flex items-center justify-center flex-shrink-0"><span class="text-xs font-bold text-orange-600">S2</span></div><div><div class="text-sm font-semibold text-slate-800">Energy Indirect</div><div class="text-xs text-slate-500">Purchased electricity for MRI/CT</div></div></div>
+                        <div class="flex items-center gap-3"><div class="w-8 h-8 rounded-lg bg-yellow-100 flex items-center justify-center flex-shrink-0"><span class="text-xs font-bold text-yellow-700">S3</span></div><div><div class="text-sm font-semibold text-slate-800">Value Chain</div><div class="text-xs text-slate-500">Manufacturing, waste, travel</div></div></div>
+                    </div>
+                </article>
+            </div>
+            <div class="reveal mt-12 bg-gradient-to-r from-brand-900 to-teal-900 rounded-2xl p-8 lg:p-10 text-white relative overflow-hidden">
+                <div class="absolute right-0 top-0 w-64 h-64 bg-brand-400/10 rounded-full -translate-y-1/2 translate-x-1/3 blur-3xl"></div>
+                <div class="relative flex flex-col lg:flex-row items-start lg:items-center gap-6">
+                    <div class="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center flex-shrink-0"><i data-lucide="recycle" class="w-8 h-8 text-brand-300"></i></div>
+                    <div class="flex-1">
+                        <h3 class="text-xl font-bold mb-2">Life Cycle Assessment (LCA)</h3>
+                        <p class="text-white/70 leading-relaxed">Evaluates environmental impact beyond operational use — from raw material extraction and manufacturing, through transportation and clinical operation, to final disposal and e-waste management.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 flex-shrink-0">
+                        <span class="px-3 py-1.5 bg-white/10 rounded-lg text-xs font-medium">Manufacturing</span>
+                        <span class="px-3 py-1.5 bg-white/10 rounded-lg text-xs font-medium">Transport</span>
+                        <span class="px-3 py-1.5 bg-white/10 rounded-lg text-xs font-medium">Operation</span>
+                        <span class="px-3 py-1.5 bg-white/10 rounded-lg text-xs font-medium">Disposal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MODALITIES ========== -->
+    <section id="modalities" class="py-24 lg:py-32 bg-white" aria-label="Imaging Modality Impact">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-brand-100 rounded-full mb-6"><i data-lucide="scan" class="w-4 h-4 text-brand-700"></i><span class="text-brand-700 text-xs font-semibold tracking-wider uppercase">Modality Impact</span></div>
+                <h2 class="text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight mb-4">Every scan has an<br><span class="text-brand-600">environmental cost</span></h2>
+                <p class="text-lg text-slate-500">Understanding the footprint of each imaging modality is the first step toward reduction</p>
+            </div>
+            <div class="reveal mb-16 bg-slate-50 rounded-3xl p-8 lg:p-12 border border-slate-100">
+                <h3 class="text-lg font-bold text-slate-800 mb-2">Comparative Energy Consumption</h3>
+                <p class="text-sm text-slate-400 mb-8">Annual electricity consumption per modality (MWh/year)</p>
+                <div class="flex items-end gap-6 lg:gap-10 h-64">
+                    <div class="flex-1 flex flex-col items-center gap-2"><span class="text-sm font-bold text-brand-700">130–180</span><div class="w-full bg-gradient-to-t from-brand-700 to-brand-400 rounded-t-xl bar-animate" style="height:90%"></div><div class="text-center"><div class="font-bold text-slate-800">MRI</div><div class="text-xs text-slate-400">3T Scanner</div></div></div>
+                    <div class="flex-1 flex flex-col items-center gap-2"><span class="text-sm font-bold text-sky-700">25–50</span><div class="w-full bg-gradient-to-t from-sky-700 to-sky-400 rounded-t-xl bar-animate" style="height:35%"></div><div class="text-center"><div class="font-bold text-slate-800">CT</div><div class="text-xs text-slate-400">Scanner</div></div></div>
+                    <div class="flex-1 flex flex-col items-center gap-2"><span class="text-sm font-bold text-teal-700">~2</span><div class="w-full bg-gradient-to-t from-teal-700 to-teal-400 rounded-t-xl bar-animate" style="height:4%"></div><div class="text-center"><div class="font-bold text-slate-800">US</div><div class="text-xs text-slate-400">Ultrasound</div></div></div>
+                    <div class="flex-1 flex flex-col items-center gap-2"><span class="text-sm font-bold text-amber-700">~1.5</span><div class="w-full bg-gradient-to-t from-amber-700 to-amber-400 rounded-t-xl bar-animate" style="height:3%"></div><div class="text-center"><div class="font-bold text-slate-800">X-ray</div><div class="text-xs text-slate-400">Digital</div></div></div>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <article class="reveal reveal-delay-1 modality-card bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                    <div class="bg-gradient-to-r from-brand-800 to-brand-600 p-6 text-white">
+                        <div class="flex items-center justify-between"><div class="flex items-center gap-3"><div class="w-12 h-12 rounded-xl bg-white/15 flex items-center justify-center"><i data-lucide="magnet" class="w-6 h-6"></i></div><div><h3 class="text-xl font-bold">MRI</h3><p class="text-white/60 text-sm">Magnetic Resonance Imaging</p></div></div><span class="px-3 py-1 bg-red-500/20 rounded-full text-xs font-bold text-red-200">Highest Impact</span></div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-start gap-3"><i data-lucide="zap" class="w-5 h-5 text-brand-600 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">Colossal Energy Drain</div><div class="text-sm text-slate-500">A 3T MRI uses as much energy as <strong>25–30 households</strong>. 60–70% consumed while idle.</div></div></div>
+                        <div class="flex items-start gap-3"><i data-lucide="thermometer" class="w-5 h-5 text-orange-500 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">HVAC Burden</div><div class="text-sm text-slate-500">For every 1 kW scanner power, <strong>0.6–0.8 kW</strong> more needed for cooling — doubling the footprint.</div></div></div>
+                        <div class="flex items-start gap-3"><i data-lucide="wind" class="w-5 h-5 text-sky-500 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">Helium Crisis</div><div class="text-sm text-slate-500">Medical imaging uses <strong>20–30% of global helium</strong>. Once released, it's lost forever.</div></div></div>
+                        <div class="bg-brand-50 rounded-xl p-4 border border-brand-100"><div class="flex items-center gap-2 mb-1"><i data-lucide="info" class="w-4 h-4 text-brand-600"></i><span class="text-xs font-bold text-brand-700">KEY INSIGHT</span></div><p class="text-sm text-brand-800">Helium extraction is tied to fossil fuel drilling — linking MRI directly to high-GHG industries.</p></div>
+                    </div>
+                </article>
+                <article class="reveal reveal-delay-2 modality-card bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                    <div class="bg-gradient-to-r from-sky-800 to-sky-600 p-6 text-white">
+                        <div class="flex items-center justify-between"><div class="flex items-center gap-3"><div class="w-12 h-12 rounded-xl bg-white/15 flex items-center justify-center"><i data-lucide="rotate-3d" class="w-6 h-6"></i></div><div><h3 class="text-xl font-bold">CT</h3><p class="text-white/60 text-sm">Computed Tomography</p></div></div><span class="px-3 py-1 bg-orange-500/20 rounded-full text-xs font-bold text-orange-200">High Impact</span></div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-start gap-3"><i data-lucide="radiation" class="w-5 h-5 text-orange-500 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">High-Dose Burden</div><div class="text-sm text-slate-500">High radiation stresses X-ray tubes, shortening lifespan and generating <strong>specialized e-waste</strong>.</div></div></div>
+                        <div class="flex items-start gap-3"><i data-lucide="moon" class="w-5 h-5 text-indigo-500 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">Standby Waste</div><div class="text-sm text-slate-500">CTs draw <strong>25–50 MWh/year</strong>. Most energy wasted in "Ready-to-Scan" mode overnight.</div></div></div>
+                        <div class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">Quick Win: Deep Sleep</div><div class="text-sm text-slate-500">Automated low-power modes reduce energy by <strong>30–40%</strong> without delaying emergency care.</div></div></div>
+                        <div class="bg-sky-50 rounded-xl p-4 border border-sky-100"><div class="flex items-center gap-2 mb-1"><i data-lucide="info" class="w-4 h-4 text-sky-600"></i><span class="text-xs font-bold text-sky-700">KEY INSIGHT</span></div><p class="text-sm text-sky-800">The greenest scan is the one medically justified — avoiding unnecessary CTs is the most effective carbon reduction strategy.</p></div>
+                    </div>
+                </article>
+                <article class="reveal reveal-delay-1 modality-card bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                    <div class="bg-gradient-to-r from-teal-800 to-teal-600 p-6 text-white">
+                        <div class="flex items-center justify-between"><div class="flex items-center gap-3"><div class="w-12 h-12 rounded-xl bg-white/15 flex items-center justify-center"><i data-lucide="monitor" class="w-6 h-6"></i></div><div><h3 class="text-xl font-bold">Ultrasound</h3><p class="text-white/60 text-sm">Diagnostic Sonography</p></div></div><span class="px-3 py-1 bg-yellow-500/20 rounded-full text-xs font-bold text-yellow-200">Moderate Impact</span></div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-start gap-3"><i data-lucide="trash-2" class="w-5 h-5 text-teal-600 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">Plastic & Gel Waste</div><div class="text-sm text-slate-500">Every exam needs coupling gel and often single-use plastic sheaths — creating <strong>non-biodegradable waste</strong>.</div></div></div>
+                        <div class="flex items-start gap-3"><i data-lucide="refresh-cw" class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">Fast Equipment Turnover</div><div class="text-sm text-slate-500">Short 5–7 year lifespan generates <strong>high volumes of e-waste</strong>.</div></div></div>
+                        <div class="flex items-start gap-3"><i data-lucide="dollar-sign" class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">Probe Economics</div><div class="text-sm text-slate-500">Specialized probes cost <strong>$20K–$50K</strong>. 25–35% of defects are handling-related.</div></div></div>
+                    </div>
+                </article>
+                <article class="reveal reveal-delay-2 modality-card bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                    <div class="bg-gradient-to-r from-amber-800 to-amber-600 p-6 text-white">
+                        <div class="flex items-center justify-between"><div class="flex items-center gap-3"><div class="w-12 h-12 rounded-xl bg-white/15 flex items-center justify-center"><i data-lucide="image" class="w-6 h-6"></i></div><div><h3 class="text-xl font-bold">X-ray</h3><p class="text-white/60 text-sm">Digital Radiography</p></div></div><span class="px-3 py-1 bg-green-500/20 rounded-full text-xs font-bold text-green-200">Lower Impact</span></div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex items-start gap-3"><i data-lucide="check-circle-2" class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">Digital Transition Wins</div><div class="text-sm text-slate-500">Eliminated toxic photo-chemicals, saved millions of trees, removed chemical wastewater pollution.</div></div></div>
+                        <div class="flex items-start gap-3"><i data-lucide="cpu" class="w-5 h-5 text-amber-500 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">Hidden Manufacturing Cost</div><div class="text-sm text-slate-500">Digital detectors rely on <strong>rare-earth minerals</strong> — mining carries a heavy carbon footprint.</div></div></div>
+                        <div class="flex items-start gap-3"><i data-lucide="battery-warning" class="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0"></i><div><div class="font-semibold text-slate-800 text-sm">Battery E-Waste</div><div class="text-sm text-slate-500">Lithium-ion batteries in portable units create <strong>hazardous e-waste</strong>.</div></div></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== DID YOU KNOW ========== -->
+    <section class="did-you-know py-20 border-y border-brand-100" aria-label="Did You Know">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="reveal flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
+                <div class="flex-shrink-0"><div class="w-20 h-20 rounded-3xl bg-brand-100 flex items-center justify-center green-glow"><i data-lucide="help-circle" class="w-10 h-10 text-brand-600"></i></div></div>
+                <div>
+                    <h3 class="text-2xl lg:text-3xl font-bold text-slate-900 mb-3">Did You Know?</h3>
+                    <p class="text-lg text-slate-600 leading-relaxed">Storing <strong class="text-slate-800">one year's worth of imaging data</strong> for a mid-sized hospital on PACS servers emits as much CO₂ as <strong class="text-brand-700">driving a car for 100,000 miles</strong>. The "digital carbon footprint" of medical imaging is an invisible but massive contributor to healthcare emissions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTRAST & CHALLENGES ========== -->
+    <section id="challenges" class="py-24 lg:py-32 bg-white" aria-label="Environmental Challenges">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-red-100 rounded-full mb-6"><i data-lucide="alert-triangle" class="w-4 h-4 text-red-600"></i><span class="text-red-700 text-xs font-semibold tracking-wider uppercase">Environmental Challenges</span></div>
+                <h2 class="text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight mb-4">The hidden cost of<br><span class="text-red-600">contrast media</span></h2>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div class="reveal reveal-delay-1 bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-3 mb-6"><div class="w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center"><i data-lucide="droplets" class="w-6 h-6 text-sky-600"></i></div><div><h3 class="text-lg font-bold text-slate-900">Iodinated Contrast (CT)</h3><p class="text-sm text-slate-400">Iodinated Contrast Media — ICM</p></div></div>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3"><span class="text-2xl font-bold text-sky-600 flex-shrink-0 w-10">95%</span><p class="text-sm text-slate-600 pt-1">excreted unchanged into hospital sewage within 24 hours</p></div>
+                        <div class="flex items-start gap-3"><i data-lucide="flask-conical" class="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Forms <strong>toxic iodinated disinfection by-products</strong> in water treatment</p></div>
+                        <div class="flex items-start gap-3"><i data-lucide="fish" class="w-5 h-5 text-teal-500 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Discharged into rivers, posing long-term risks to aquatic ecosystems</p></div>
+                    </div>
+                </div>
+                <div class="reveal reveal-delay-2 bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-3 mb-6"><div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center"><i data-lucide="atom" class="w-6 h-6 text-purple-600"></i></div><div><h3 class="text-lg font-bold text-slate-900">Gadolinium Contrast (MRI)</h3><p class="text-sm text-slate-400">Gadolinium-Based Contrast Agents</p></div></div>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3"><span class="text-lg font-bold text-purple-600 flex-shrink-0 w-16">3,500t</span><p class="text-sm text-slate-600 pt-1">of earth displaced per tonne of clinical-grade Gadolinium</p></div>
+                        <div class="flex items-start gap-3"><span class="text-lg font-bold text-purple-600 flex-shrink-0 w-16">7.1M L</span><p class="text-sm text-slate-600 pt-1">water consumed per tonne — 420 GJ energy (powers a home 4 years)</p></div>
+                        <div class="flex items-start gap-3"><i data-lucide="brain" class="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Causes <strong>Gadolinium Deposition Disease</strong> — retained in brain, bone, skin</p></div>
+                        <div class="flex items-start gap-3"><i data-lucide="sprout" class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Inhibits algal growth <strong>30–50%</strong>, detected in 80% of tap water samples</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal mt-10 bg-gradient-to-r from-brand-50 to-teal-50 rounded-2xl p-8 lg:p-10 border border-brand-100">
+                <div class="flex items-center gap-3 mb-5"><div class="w-10 h-10 rounded-xl bg-brand-100 flex items-center justify-center"><i data-lucide="sparkles" class="w-5 h-5 text-brand-700"></i></div><h3 class="text-xl font-bold text-slate-900">Next-Generation Alternatives</h3></div>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white/70 rounded-xl p-5"><div class="text-2xl font-bold text-brand-700 mb-1">50–60%</div><div class="text-sm text-slate-600">Dose reduction with new macrocyclic agents</div></div>
+                    <div class="bg-white/70 rounded-xl p-5"><div class="text-2xl font-bold text-teal-700 mb-1">100%</div><div class="text-sm text-slate-600">Clearance within 24h for manganese-based agents</div></div>
+                    <div class="bg-white/70 rounded-xl p-5"><div class="text-2xl font-bold text-sky-700 mb-1">Iron-based</div><div class="text-sm text-slate-600">SPIONs as "Dethroning Gadolinium" alternatives</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ROLE OF RTs ========== -->
+    <section id="technologists" class="py-24 lg:py-32 bg-slate-900 text-white relative overflow-hidden" aria-label="Role of Radiologic Technologists">
+        <div class="absolute inset-0 dot-pattern opacity-30"></div>
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-brand-600/5 rounded-full blur-3xl"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-white/10 rounded-full mb-6"><i data-lucide="user-check" class="w-4 h-4 text-brand-400"></i><span class="text-brand-300 text-xs font-semibold tracking-wider uppercase">The Human Factor</span></div>
+                <h2 class="text-4xl lg:text-5xl font-bold tracking-tight leading-tight mb-4">Radiologic Technologists:<br><span class="text-brand-400">The Strategic Gatekeepers</span></h2>
+                <p class="text-lg text-white/50">The success of any Green Protocol hinges on Knowledge, Attitude, and Practice</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6 mb-12">
+                <div class="reveal reveal-delay-1 rounded-2xl p-8 bg-white/5 border border-white/10 hover:bg-white/10 transition-all group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-500/20 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"><i data-lucide="brain" class="w-7 h-7 text-brand-400"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Knowledge</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Understanding environmental impact of each modality, carbon cost of contrast agents, and LCA principles.</p>
+                </div>
+                <div class="reveal reveal-delay-2 rounded-2xl p-8 bg-white/5 border border-white/10 hover:bg-white/10 transition-all group">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-500/20 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"><i data-lucide="heart" class="w-7 h-7 text-teal-400"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Attitude</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">85% of RTs express high concern for climate change, yet feel powerless without institutional support.</p>
+                </div>
+                <div class="reveal reveal-delay-3 rounded-2xl p-8 bg-white/5 border border-white/10 hover:bg-white/10 transition-all group">
+                    <div class="w-14 h-14 rounded-2xl bg-sky-500/20 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform"><i data-lucide="hand" class="w-7 h-7 text-sky-400"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Practice</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Power-save protocols, precision injection, waste segregation, and AI optimization translate awareness into impact.</p>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="reveal rounded-2xl bg-white/5 border border-white/10 p-8">
+                    <h3 class="text-lg font-bold mb-5 flex items-center gap-2"><i data-lucide="zap" class="w-5 h-5 text-brand-400"></i>Operational Stewardship</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3"><div class="w-8 h-8 rounded-lg bg-brand-500/20 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="power" class="w-4 h-4 text-brand-400"></i></div><div><div class="text-sm font-semibold text-white/90">Power-Save Protocol</div><div class="text-sm text-white/40">Reduces energy by <span class="text-brand-400 font-semibold">up to 30%</span> annually</div></div></div>
+                        <div class="flex items-start gap-3"><div class="w-8 h-8 rounded-lg bg-sky-500/20 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="snowflake" class="w-4 h-4 text-sky-400"></i></div><div><div class="text-sm font-semibold text-white/90">MRI Cryogen Management</div><div class="text-sm text-white/40">Preventing helium quench events</div></div></div>
+                    </div>
+                </div>
+                <div class="reveal rounded-2xl bg-white/5 border border-white/10 p-8">
+                    <h3 class="text-lg font-bold mb-5 flex items-center gap-2"><i data-lucide="flask-round" class="w-5 h-5 text-teal-400"></i>Contrast & Dose Stewardship</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3"><div class="w-8 h-8 rounded-lg bg-teal-500/20 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="target" class="w-4 h-4 text-teal-400"></i></div><div><div class="text-sm font-semibold text-white/90">Precision Injection</div><div class="text-sm text-white/40">Reduces waste by <span class="text-teal-400 font-semibold">15–20%</span> per shift</div></div></div>
+                        <div class="flex items-start gap-3"><div class="w-8 h-8 rounded-lg bg-purple-500/20 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="cpu" class="w-4 h-4 text-purple-400"></i></div><div><div class="text-sm font-semibold text-white/90">AI-Driven Readiness</div><div class="text-sm text-white/40">High-fidelity at <span class="text-purple-400 font-semibold">10–50%</span> of standard Gd dose</div></div></div>
+                    </div>
+                </div>
+                <div class="reveal rounded-2xl bg-white/5 border border-white/10 p-8">
+                    <h3 class="text-lg font-bold mb-5 flex items-center gap-2"><i data-lucide="trash" class="w-5 h-5 text-orange-400"></i>Waste Segregation</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3"><div class="w-8 h-8 rounded-lg bg-orange-500/20 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="alert-circle" class="w-4 h-4 text-orange-400"></i></div><div><div class="text-sm font-semibold text-white/90">"Sharps Bin" Fallacy</div><div class="text-sm text-white/40">Wrong disposal → <span class="text-orange-400 font-semibold">1.85 t CO₂e/tonne</span> incineration</div></div></div>
+                        <div class="flex items-start gap-3"><div class="w-8 h-8 rounded-lg bg-green-500/20 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="check-circle" class="w-4 h-4 text-green-400"></i></div><div><div class="text-sm font-semibold text-white/90">Proper Segregation</div><div class="text-sm text-white/40">Up to <span class="text-green-400 font-semibold">98% reduction</span> in waste costs</div></div></div>
+                    </div>
+                </div>
+                <div class="reveal rounded-2xl bg-white/5 border border-white/10 p-8">
+                    <h3 class="text-lg font-bold mb-5 flex items-center gap-2"><i data-lucide="users" class="w-5 h-5 text-sky-400"></i>Leadership & Culture</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3"><div class="w-8 h-8 rounded-lg bg-sky-500/20 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="award" class="w-4 h-4 text-sky-400"></i></div><div><div class="text-sm font-semibold text-white/90">Sustainability Champions</div><div class="text-sm text-white/40">Senior RT modeling makes juniors <span class="text-sky-400 font-semibold">70% more likely</span> to adopt</div></div></div>
+                        <div class="flex items-start gap-3"><div class="w-8 h-8 rounded-lg bg-brand-500/20 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="network" class="w-4 h-4 text-brand-400"></i></div><div><div class="text-sm font-semibold text-white/90">Multiplier Effect</div><div class="text-sm text-white/40">P2P exchange reduces waste by <span class="text-brand-400 font-semibold">45% in 6 months</span></div></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal mt-12 rounded-2xl bg-gradient-to-r from-red-500/10 to-orange-500/10 border border-red-500/20 p-8 lg:p-10">
+                <div class="flex flex-col lg:flex-row items-start lg:items-center gap-6">
+                    <div class="w-16 h-16 rounded-2xl bg-red-500/15 flex items-center justify-center flex-shrink-0"><i data-lucide="alert-triangle" class="w-8 h-8 text-red-400"></i></div>
+                    <div class="flex-1"><h3 class="text-xl font-bold mb-2 text-red-300">The Knowledge-Action Gap</h3><p class="text-white/60 leading-relaxed">While <strong class="text-white/80">85% of technologists</strong> express high concern for climate change, <strong class="text-red-300">less than 25%</strong> feel they have sufficient institutional training to implement sustainable practices.</p></div>
+                    <div class="flex-shrink-0 text-center"><div class="text-5xl font-bold text-red-400">3.4×</div><div class="text-xs text-white/40 mt-1">Awareness vs. Readiness</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== AI ========== -->
+    <section id="ai" class="py-24 lg:py-32 bg-white" aria-label="AI and Digital Transformation">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-violet-100 rounded-full mb-6"><i data-lucide="cpu" class="w-4 h-4 text-violet-600"></i><span class="text-violet-700 text-xs font-semibold tracking-wider uppercase">AI & Digital</span></div>
+                <h2 class="text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight mb-4">AI: The Green<br><span class="text-violet-600">Revolution</span></h2>
+                <p class="text-lg text-slate-500">Passive sustainability — reducing impact without extra effort from technologists</p>
+            </div>
+            <div class="reveal grid grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+                <div class="stat-card bg-gradient-to-br from-violet-50 to-white rounded-2xl p-6 border border-violet-100 text-center"><div class="stat-icon w-12 h-12 rounded-xl bg-violet-100 flex items-center justify-center mx-auto mb-3"><i data-lucide="trending-down" class="w-6 h-6 text-violet-600"></i></div><div class="text-3xl font-bold text-slate-900">80–90%</div><div class="text-sm text-slate-500 mt-1">Contrast dose reduction (CCTA)</div></div>
+                <div class="stat-card bg-gradient-to-br from-brand-50 to-white rounded-2xl p-6 border border-brand-100 text-center"><div class="stat-icon w-12 h-12 rounded-xl bg-brand-100 flex items-center justify-center mx-auto mb-3"><i data-lucide="shield" class="w-6 h-6 text-brand-600"></i></div><div class="text-3xl font-bold text-slate-900">36–70%</div><div class="text-sm text-slate-500 mt-1">Radiation dose reduction</div></div>
+                <div class="stat-card bg-gradient-to-br from-sky-50 to-white rounded-2xl p-6 border border-sky-100 text-center"><div class="stat-icon w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center mx-auto mb-3"><i data-lucide="baby" class="w-6 h-6 text-sky-600"></i></div><div class="text-3xl font-bold text-slate-900">95%</div><div class="text-sm text-slate-500 mt-1">Reduction in pediatric protocols</div></div>
+                <div class="stat-card bg-gradient-to-br from-teal-50 to-white rounded-2xl p-6 border border-teal-100 text-center"><div class="stat-icon w-12 h-12 rounded-xl bg-teal-100 flex items-center justify-center mx-auto mb-3"><i data-lucide="check-check" class="w-6 h-6 text-teal-600"></i></div><div class="text-3xl font-bold text-slate-900">10→1</div><div class="text-sm text-slate-500 mt-1">mSv in AI-assisted CT</div></div>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-6">
+                <div class="reveal reveal-delay-1 bg-slate-50 rounded-2xl p-8 border border-slate-100"><div class="flex items-center gap-3 mb-6"><div class="w-10 h-10 rounded-xl bg-violet-100 flex items-center justify-center"><i data-lucide="scan-line" class="w-5 h-5 text-violet-600"></i></div><h3 class="text-lg font-bold text-slate-900">Automated Dose Optimization</h3></div><p class="text-sm text-slate-500 leading-relaxed">Deep Learning Reconstruction achieves high-quality images with lower radiation — reducing electrical load and heat generation passively.</p></div>
+                <div class="reveal reveal-delay-2 bg-slate-50 rounded-2xl p-8 border border-slate-100"><div class="flex items-center gap-3 mb-6"><div class="w-10 h-10 rounded-xl bg-brand-100 flex items-center justify-center"><i data-lucide="calendar-clock" class="w-5 h-5 text-brand-600"></i></div><h3 class="text-lg font-bold text-slate-900">Smart Scheduling & Standby</h3></div><p class="text-sm text-slate-500 leading-relaxed">AI predicts "Patient Gaps" and auto-transitions scanners to low-power states — removing decision burden from RTs.</p></div>
+                <div class="reveal reveal-delay-1 bg-slate-50 rounded-2xl p-8 border border-slate-100"><div class="flex items-center gap-3 mb-6"><div class="w-10 h-10 rounded-xl bg-teal-100 flex items-center justify-center"><i data-lucide="check-circle-2" class="w-5 h-5 text-teal-600"></i></div><h3 class="text-lg font-bold text-slate-900">First-Time-Right Imaging</h3></div><p class="text-sm text-slate-500 leading-relaxed">AI assists heart rate monitoring and bolus timing in CCTA — preventing repeat scans and protecting the environment from wasted resources.</p></div>
+                <div class="reveal reveal-delay-2 bg-slate-50 rounded-2xl p-8 border border-slate-100"><div class="flex items-center gap-3 mb-6"><div class="w-10 h-10 rounded-xl bg-sky-100 flex items-center justify-center"><i data-lucide="bar-chart-3" class="w-5 h-5 text-sky-600"></i></div><h3 class="text-lg font-bold text-slate-900">Cross-Modality Expansion</h3></div><p class="text-sm text-slate-500 leading-relaxed">AI expanding to fluoroscopy and PET — optimizing radiotracer doses and enhancing reconstruction across all modalities.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WASTE ========== -->
+    <section id="waste" class="py-24 lg:py-32 bg-slate-50" aria-label="Waste Management">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-orange-100 rounded-full mb-6"><i data-lucide="recycle" class="w-4 h-4 text-orange-600"></i><span class="text-orange-700 text-xs font-semibold tracking-wider uppercase">Waste Management</span></div>
+                <h2 class="text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight mb-4">From burden to<br><span class="text-orange-600">strategic optimization</span></h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <article class="reveal reveal-delay-1 bg-white rounded-2xl p-8 border border-slate-100 hover:shadow-lg transition-shadow"><div class="flex items-center gap-3 mb-5"><div class="w-12 h-12 rounded-xl bg-red-100 flex items-center justify-center"><i data-lucide="flask-conical" class="w-6 h-6 text-red-600"></i></div><div><h3 class="text-lg font-bold text-slate-900">Chemical Contaminants</h3></div></div><p class="text-sm text-slate-500 leading-relaxed mb-4">ICM and GBCAs don't degrade in standard wastewater treatment, entering aquatic ecosystems.</p><div class="flex items-center gap-3 p-3 bg-green-50 rounded-xl"><i data-lucide="arrow-right" class="w-4 h-4 text-green-600 flex-shrink-0"></i><span class="text-sm text-green-800 font-medium">Contrast reclamation reduces emissions 30–40%</span></div></article>
+                <article class="reveal reveal-delay-2 bg-white rounded-2xl p-8 border border-slate-100 hover:shadow-lg transition-shadow"><div class="flex items-center gap-3 mb-5"><div class="w-12 h-12 rounded-xl bg-orange-100 flex items-center justify-center"><i data-lucide="settings" class="w-6 h-6 text-orange-600"></i></div><div><h3 class="text-lg font-bold text-slate-900">Operational Efficiency</h3></div></div><p class="text-sm text-slate-500 leading-relaxed mb-4">Wrong disposal in sharps containers → high-temperature incineration (1.85 t CO₂e/tonne).</p><div class="flex items-center gap-3 p-3 bg-green-50 rounded-xl"><i data-lucide="arrow-right" class="w-4 h-4 text-green-600 flex-shrink-0"></i><span class="text-sm text-green-800 font-medium">Proper training reduces yellow bin usage 98%</span></div></article>
+                <article class="reveal reveal-delay-1 bg-white rounded-2xl p-8 border border-slate-100 hover:shadow-lg transition-shadow"><div class="flex items-center gap-3 mb-5"><div class="w-12 h-12 rounded-xl bg-slate-100 flex items-center justify-center"><i data-lucide="shield" class="w-6 h-6 text-slate-600"></i></div><div><h3 class="text-lg font-bold text-slate-900">Physical Burden</h3></div></div><p class="text-sm text-slate-500 leading-relaxed mb-4">Lead in radiation shielding is toxic. Routine inspections extend gear lifespan.</p><div class="flex items-center gap-3 p-3 bg-green-50 rounded-xl"><i data-lucide="arrow-right" class="w-4 h-4 text-green-600 flex-shrink-0"></i><span class="text-sm text-green-800 font-medium">Lead-free composites (bismuth, tungsten, tin)</span></div></article>
+                <article class="reveal reveal-delay-2 bg-white rounded-2xl p-8 border border-slate-100 hover:shadow-lg transition-shadow"><div class="flex items-center gap-3 mb-5"><div class="w-12 h-12 rounded-xl bg-violet-100 flex items-center justify-center"><i data-lucide="database" class="w-6 h-6 text-violet-600"></i></div><div><h3 class="text-lg font-bold text-slate-900">Digital Footprint</h3></div></div><p class="text-sm text-slate-500 leading-relaxed mb-4">Storing one MRI study for 10 years equals short-distance vehicle travel in carbon.</p><div class="flex items-center gap-3 p-3 bg-green-50 rounded-xl"><i data-lucide="arrow-right" class="w-4 h-4 text-green-600 flex-shrink-0"></i><span class="text-sm text-green-800 font-medium">Circular procurement + "data hygiene"</span></div></article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BARRIERS ========== -->
+    <section id="barriers" class="py-24 lg:py-32 bg-white" aria-label="Barriers and Challenges">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-slate-100 rounded-full mb-6"><i data-lucide="shield-alert" class="w-4 h-4 text-slate-600"></i><span class="text-slate-600 text-xs font-semibold tracking-wider uppercase">Barriers</span></div>
+                <h2 class="text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight mb-4">Why change is<br><span class="text-slate-500">so difficult</span></h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="reveal reveal-delay-1 bg-slate-50 rounded-2xl p-7 border border-slate-100 hover:border-red-200 transition-all group"><div class="w-10 h-10 rounded-xl bg-red-100 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform"><i data-lucide="timer" class="w-5 h-5 text-red-600"></i></div><h3 class="font-bold text-slate-900 mb-2">Behavioral</h3><ul class="space-y-2 text-sm text-slate-500"><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-red-400 mt-1.5 flex-shrink-0"></i>Speed over sustainability</li><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-red-400 mt-1.5 flex-shrink-0"></i>"Quality Fear" perception</li><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-red-400 mt-1.5 flex-shrink-0"></i>High-resource "safe" protocols</li></ul></div>
+                <div class="reveal reveal-delay-2 bg-slate-50 rounded-2xl p-7 border border-slate-100 hover:border-orange-200 transition-all group"><div class="w-10 h-10 rounded-xl bg-orange-100 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform"><i data-lucide="building" class="w-5 h-5 text-orange-600"></i></div><h3 class="font-bold text-slate-900 mb-2">Structural</h3><ul class="space-y-2 text-sm text-slate-500"><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-orange-400 mt-1.5 flex-shrink-0"></i>Old buildings, unoptimized HVAC</li><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-orange-400 mt-1.5 flex-shrink-0"></i>High volumes & staff shortages</li><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-orange-400 mt-1.5 flex-shrink-0"></i>No time for protocols</li></ul></div>
+                <div class="reveal reveal-delay-3 bg-slate-50 rounded-2xl p-7 border border-slate-100 hover:border-yellow-200 transition-all group"><div class="w-10 h-10 rounded-xl bg-yellow-100 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform"><i data-lucide="coins" class="w-5 h-5 text-yellow-600"></i></div><h3 class="font-bold text-slate-900 mb-2">Economic</h3><ul class="space-y-2 text-sm text-slate-500"><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-yellow-400 mt-1.5 flex-shrink-0"></i>Lowest-price procurement</li><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-yellow-400 mt-1.5 flex-shrink-0"></i>No "Green" performance metrics</li><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-yellow-400 mt-1.5 flex-shrink-0"></i>Cases/quality only KPIs</li></ul></div>
+                <div class="reveal reveal-delay-1 bg-slate-50 rounded-2xl p-7 border border-slate-100 hover:border-blue-200 transition-all group"><div class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform"><i data-lucide="book-x" class="w-5 h-5 text-blue-600"></i></div><h3 class="font-bold text-slate-900 mb-2">Knowledge & Policy</h3><ul class="space-y-2 text-sm text-slate-500"><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-blue-400 mt-1.5 flex-shrink-0"></i>No formal sustainability training</li><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-blue-400 mt-1.5 flex-shrink-0"></i>Unnecessary imaging unchallenged</li><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-blue-400 mt-1.5 flex-shrink-0"></i>Limited eco-label awareness</li></ul></div>
+                <div class="reveal reveal-delay-2 bg-slate-50 rounded-2xl p-7 border border-slate-100 hover:border-green-200 transition-all group md:col-span-2"><div class="w-10 h-10 rounded-xl bg-green-100 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform"><i data-lucide="trash-2" class="w-5 h-5 text-green-600"></i></div><h3 class="font-bold text-slate-900 mb-2">Waste Management Barriers</h3><div class="grid sm:grid-cols-2 gap-4"><ul class="space-y-2 text-sm text-slate-500"><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-green-400 mt-1.5 flex-shrink-0"></i>All materials treated as "hazardous"</li><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-green-400 mt-1.5 flex-shrink-0"></i>Red bags for non-infectious waste</li></ul><ul class="space-y-2 text-sm text-slate-500"><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-green-400 mt-1.5 flex-shrink-0"></i>Yellow boxes for general trash</li><li class="flex items-start gap-2"><i data-lucide="minus" class="w-3 h-3 text-green-400 mt-1.5 flex-shrink-0"></i>Incineration as default disposal</li></ul></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== RECOMMENDATIONS ========== -->
+    <section id="recommendations" class="py-24 lg:py-32 bg-gradient-to-b from-brand-50 to-white" aria-label="Recommendations">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-brand-100 rounded-full mb-6"><i data-lucide="compass" class="w-4 h-4 text-brand-700"></i><span class="text-brand-700 text-xs font-semibold tracking-wider uppercase">Recommendations</span></div>
+                <h2 class="text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight mb-4">A roadmap for<br><span class="text-brand-600">Net-Zero radiology</span></h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="reveal reveal-delay-1 bg-white rounded-2xl p-8 border border-brand-100 shadow-sm hover:shadow-lg transition-shadow"><div class="flex items-center gap-3 mb-6"><div class="w-12 h-12 rounded-2xl bg-brand-100 flex items-center justify-center"><i data-lucide="graduation-cap" class="w-6 h-6 text-brand-700"></i></div><h3 class="text-xl font-bold text-slate-900">Educational Reform</h3></div><div class="space-y-3"><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="scale" class="w-4 h-4 text-brand-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Integrate <strong>ethics & environmental responsibility</strong> into RT curricula</p></div><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="clipboard-check" class="w-4 h-4 text-brand-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Develop <strong>assessment tools</strong> for sustainability in clinical practice</p></div><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="globe" class="w-4 h-4 text-brand-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Encourage <strong>global academic exchange</strong> with Green Radiology pioneers</p></div></div></div>
+                <div class="reveal reveal-delay-2 bg-white rounded-2xl p-8 border border-sky-100 shadow-sm hover:shadow-lg transition-shadow"><div class="flex items-center gap-3 mb-6"><div class="w-12 h-12 rounded-2xl bg-sky-100 flex items-center justify-center"><i data-lucide="landmark" class="w-6 h-6 text-sky-700"></i></div><h3 class="text-xl font-bold text-slate-900">Institutional Shifts</h3></div><div class="space-y-3"><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="users" class="w-4 h-4 text-sky-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600"><strong>Educate patients</strong> about reducing unnecessary repeat imaging</p></div><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="cpu" class="w-4 h-4 text-sky-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Apply <strong>AI for scheduling</strong> to minimize idle energy</p></div><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="file-bar-chart" class="w-4 h-4 text-sky-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Publish <strong>annual sustainability reports</strong></p></div></div></div>
+                <div class="reveal reveal-delay-1 bg-white rounded-2xl p-8 border border-violet-100 shadow-sm hover:shadow-lg transition-shadow"><div class="flex items-center gap-3 mb-6"><div class="w-12 h-12 rounded-2xl bg-violet-100 flex items-center justify-center"><i data-lucide="microscope" class="w-6 h-6 text-violet-700"></i></div><h3 class="text-xl font-bold text-slate-900">Technology & AI</h3></div><div class="space-y-3"><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="flask-conical" class="w-4 h-4 text-violet-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Explore <strong>eco-friendly contrast</strong> and protective consumables</p></div><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="link" class="w-4 h-4 text-violet-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Extend to <strong>nuclear medicine & radiotherapy</strong></p></div><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="activity" class="w-4 h-4 text-violet-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Implement <strong>lifecycle monitoring</strong> systems</p></div></div></div>
+                <div class="reveal reveal-delay-2 bg-white rounded-2xl p-8 border border-orange-100 shadow-sm hover:shadow-lg transition-shadow"><div class="flex items-center gap-3 mb-6"><div class="w-12 h-12 rounded-2xl bg-orange-100 flex items-center justify-center"><i data-lucide="sun" class="w-6 h-6 text-orange-700"></i></div><h3 class="text-xl font-bold text-slate-900">Climate Adaptation (Egypt)</h3></div><div class="space-y-3"><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="heart-handshake" class="w-4 h-4 text-orange-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Ensure <strong>equitable access</strong> in rural areas</p></div><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="megaphone" class="w-4 h-4 text-orange-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Launch <strong>community awareness campaigns</strong></p></div><div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl"><i data-lucide="map-pin" class="w-4 h-4 text-orange-600 mt-0.5 flex-shrink-0"></i><p class="text-sm text-slate-600">Align with <strong>national climate resilience plans</strong></p></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONCLUSION ========== -->
+    <section id="conclusion" class="py-24 lg:py-32 bg-white relative overflow-hidden" aria-label="Conclusion">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-brand-50 rounded-full blur-3xl opacity-50"></div>
+        <div class="relative z-10 max-w-4xl mx-auto px-6 lg:px-12 text-center">
+            <div class="reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-brand-100 rounded-full mb-8"><i data-lucide="flag" class="w-4 h-4 text-brand-700"></i><span class="text-brand-700 text-xs font-semibold tracking-wider uppercase">Conclusion</span></div>
+                <h2 class="text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight mb-8">The transition toward Green Radiology is a <span class="text-brand-600">strategic necessity</span></h2>
+                <div class="space-y-6 text-lg text-slate-500 leading-relaxed max-w-3xl mx-auto text-left">
+                    <p>Healthcare accounts for up to <strong class="text-slate-800">5% of global GHG emissions</strong>. A single 3T MRI consumes as much power as 30 households, with 70% wasted during idle time.</p>
+                    <p>The <strong class="text-slate-800">Radiologic Technologist is the vital link</strong> — managing equipment duty cycles, contrast stewardship, and waste disposal. A "Knowledge-Action Gap" persists.</p>
+                    <p><strong class="text-slate-800">AI reduces contrast doses by 90%</strong> and radiation by up to 70% without compromising quality. In Egypt, helium-free magnets and efficient HVAC are crucial.</p>
+                    <p class="text-brand-800 font-semibold text-xl">Achieving Net-Zero requires embedding "Eco-Physics" into RT curricula — ensuring life-saving diagnostics without compromising our planet.</p>
+                </div>
+                <div class="mt-12 flex flex-wrap justify-center gap-4">
+                    <a href="#hero" class="inline-flex items-center gap-2 px-8 py-4 bg-brand-900 text-white font-semibold rounded-full hover:bg-brand-800 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-brand-900/20"><i data-lucide="arrow-up" class="w-4 h-4"></i>Back to Top</a>
+                    <a href="#recommendations" class="inline-flex items-center gap-2 px-8 py-4 bg-white text-slate-800 font-semibold rounded-full border border-slate-200 hover:border-slate-300 hover:shadow-md transition-all">View Recommendations<i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== REFERENCES ========== -->
+    <section id="references" class="py-16 bg-slate-50 border-t border-slate-200" aria-label="References">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <button id="refsToggle" class="w-full flex items-center justify-between py-4 group" aria-expanded="false" aria-controls="refsContent">
+                <div class="flex items-center gap-3"><i data-lucide="book-open" class="w-5 h-5 text-slate-400"></i><span class="text-lg font-bold text-slate-700">References</span><span class="text-sm text-slate-400">(68 citations)</span></div>
+                <div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center group-hover:bg-slate-300 transition-colors"><i data-lucide="chevron-down" id="refsChevron" class="w-4 h-4 text-slate-600 transition-transform duration-300"></i></div>
+            </button>
+            <div id="refsContent" class="collapsible-content" role="region">
+                <div class="pt-4 pb-8 grid md:grid-cols-2 gap-x-8 gap-y-2 text-sm text-slate-500">
+                    <p class="leading-relaxed">[1] Lojo-Lendoiro, S., et al. (2024). Green radiology. <em>Radiología</em>, 66(3), 254–263.</p>
+                    <p class="leading-relaxed">[2] Crowley, R. A. (2016). Climate Change and Health. <em>Annals of Internal Medicine</em>, 164(9).</p>
+                    <p class="leading-relaxed">[3] IEA. (2009). <em>World Energy Outlook Special Report</em>.</p>
+                    <p class="leading-relaxed">[4] RSNA. (2025). Sustainability in Radiology: Position Paper. <em>Radiology</em>.</p>
+                    <p class="leading-relaxed">[5] Brown, M., et al. (2023). CT Energy Use. <em>Canadian Assoc. of Radiologists J.</em>, 74(2).</p>
+                    <p class="leading-relaxed">[6] Liu, Y., & Wang, J. (2018). <em>PACS and Digital Medicine</em>. CRC Press.</p>
+                    <p class="leading-relaxed">[7] ICM Waste Management. <em>Molecules</em>, 31(3), 551.</p>
+                    <p class="leading-relaxed">[8] Kantanka, et al. (2025). Climate change in MENA. Edward Elgar Publishing.</p>
+                    <p class="leading-relaxed">[9] Ohene-Botwe, et al. (2024). Sustainability in radiography. <em>Radiography</em>, 30(S1).</p>
+                    <p class="leading-relaxed">[10] Sustainability among RTs. <em>European Radiology</em>, 35(9), 5427–5436.</p>
+                    <p class="leading-relaxed">[11–68] Additional references available in the full research paper.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-slate-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid md:grid-cols-3 gap-10 mb-12">
+                <div>
+                    <div class="flex items-center gap-2.5 mb-4"><div class="w-9 h-9 rounded-xl bg-brand-600 flex items-center justify-center"><i data-lucide="leaf" class="w-5 h-5 text-white"></i></div><span class="font-bold text-lg">Green Radiology</span></div>
+                    <p class="text-sm text-white/40 leading-relaxed">A research project from Misr University for Science & Technology, Faculty of Applied Health Science Technology, Radiology & Medical Imaging Technology Program.</p>
+                </div>
+                <div><h4 class="font-semibold text-sm text-white/60 uppercase tracking-wider mb-4">Research Team</h4><p class="text-sm text-white/40 leading-relaxed">Supervised by T.A Aya Abdelaziz Abdelhadi<br>Under guidance of Prof. Dr. Dina Husseiny & Prof. Dr. Abeer Amin</p></div>
+                <div><h4 class="font-semibold text-sm text-white/60 uppercase tracking-wider mb-4">Quick Links</h4><div class="space-y-2"><a href="#about" class="block text-sm text-white/40 hover:text-white/70 transition-colors">About</a><a href="#modalities" class="block text-sm text-white/40 hover:text-white/70 transition-colors">Modalities</a><a href="#technologists" class="block text-sm text-white/40 hover:text-white/70 transition-colors">Role of RTs</a><a href="#ai" class="block text-sm text-white/40 hover:text-white/70 transition-colors">AI & Digital</a><a href="#references" class="block text-sm text-white/40 hover:text-white/70 transition-colors">References</a></div></div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-xs text-white/30">© 2025 Misr University for Science & Technology. All rights reserved.</p>
+                <div class="flex items-center gap-2"><span class="text-xs text-white/30">Aligned with</span><span class="px-2.5 py-1 bg-white/5 rounded text-xs text-white/50 font-medium">SDG Goals</span><span class="px-2.5 py-1 bg-white/5 rounded text-xs text-white/50 font-medium">WHO Framework</span><span class="px-2.5 py-1 bg-white/5 rounded text-xs text-white/50 font-medium">Net-Zero 2050</span></div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => { navbar.classList.toggle('nav-scrolled', window.scrollY > 80); });
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+        const revealObserver = new IntersectionObserver(e => e.forEach(el => { if (el.isIntersecting) el.target.classList.add('active'); }), { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+        const barSection = document.querySelector('.bar-animate');
+        if (barSection) { const bObs = new IntersectionObserver(e => e.forEach(en => { if (en.isIntersecting) document.querySelectorAll('.bar-animate').forEach(b => { const h = b.style.height; b.style.height='0%'; setTimeout(() => b.style.height=h, 100); }); }), {threshold:0.3}); bObs.observe(barSection); }
+        const refsToggle = document.getElementById('refsToggle');
+        const refsContent = document.getElementById('refsContent');
+        const refsChevron = document.getElementById('refsChevron');
+        refsToggle.addEventListener('click', () => { const open = refsContent.classList.toggle('open'); refsChevron.style.transform = open ? 'rotate(180deg)' : 'rotate(0)'; refsToggle.setAttribute('aria-expanded', open); });
+        document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', function(e) { e.preventDefault(); const t = document.querySelector(this.getAttribute('href')); if(t) window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 80, behavior: 'smooth' }); }));
+    </script>
+</body>
+</html>
